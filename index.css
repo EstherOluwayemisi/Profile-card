@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:hsl(185, 75%, 39%) ;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+  width: 320px;
+  height: 50vh;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.card-header {
+  background: url(Asset/profile-card-component-main/images/bg-pattern-card.svg);
+  background-size: cover;
+  height: 30%;
+}
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 5px solid white;
+  position: relative;
+  top: 50px;
+}
+.card-body {
+  padding: 60px 20px 20px;
+}
+.card-body h2 {
+  font-size: 18px;
+  color:hsl(229, 23%, 23%);
+}
+.card-body h2 span {
+  color: hsl(227, 10%, 46%);
+  font-weight: normal;
+  margin-left: 6px;
+}
+.location {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-top: 5px;
+}
+hr{
+   margin-top: 18px; 
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.stats div {
+  width: 40px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.stats span {
+  font-size: smaller;
+  color: #7f8c8d;
+}
+@media only screen and (max-width: 600px){
+    body{
+   width: 100%;
+      display: flex;
+    justify-content: center;
+   height: 100vh;
+    }
+    .card {
+ max-width: 290%;
+  height: 50%
+}
+}
